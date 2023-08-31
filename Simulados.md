@@ -1,3 +1,0 @@
-O sistema de simulados é uma plataforma online para os professores que vai permitir que sejam feitos simulados com o objetivo de identificar quais são as dificuldades dos alunos em suas respectivas disciplinas. Com esta ferramenta, os professores podem planejar e ajustar melhor o processo de ensino-aprendizagem na sua área de atuação, oferecendo feedbacks e intervenções mais eficazes aos seus alunos.
-
-Por meio deste sistema, o professor terá uma ferramenta que auxiliará em seu dia a dia na disciplina.
